@@ -1,0 +1,19 @@
+# Сборка Rust
+/target/
+*.pdb
+*.ilk
+
+# Локальные данные, бэкапы и журналы (создаются при работе программы)
+/Backups/
+/State/
+/Logs/
+/Backup_*/
+
+# Готовые бинарники (публикуются только в GitHub Releases)
+/gamemode.exe
+/gamemode_real.exe
+*.exe
+
+# Личные черновики и временные скриншоты
+/docs/screenshots/tmp/
+*.log
